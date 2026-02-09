@@ -1,0 +1,15 @@
+{
+  "original": "https://www.codeforces.com/problemset/problem/1915/F",
+  "title": "Lantern Barge Meetings",
+  "tags": [
+    "Basic Data Structures",
+    "Sorting Algorithms",
+    "Searching Algorithms",
+    "Arrays and Lists",
+    "Algorithm Complexity and Big O Notation"
+  ],
+  "model_breaking": true,
+  "time": 4,
+  "space": 128,
+  "github_link": "https://github.com/MSFT-Codeforces/lantern_barge_meetings"
+}
